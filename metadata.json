@@ -1,0 +1,6 @@
+{
+  "name": "Lamps & Lot",
+  "description": "Minimalist architectural lighting, bespoke chandeliers, and certified electrical engineering for residential, hospitality, and commercial spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
